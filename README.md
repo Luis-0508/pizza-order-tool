@@ -1,63 +1,51 @@
-# 🍕 Pizza Order Tool
+<div align="center">
 
-A simple and user-friendly **pizza ordering web app** with support for multiple languages (currently English, German, and Italian).  
-Designed to quickly collect pizza orders in group settings such as small offices, events, or casual meetups.
+# Pizza Order Tool
 
----
+**A small multilingual web app that collects pizza orders from a group and turns them into one summary.**
 
-## 🚀 Features
+[![Live demo](https://img.shields.io/badge/live-demo-222?logo=github&logoColor=white)](https://luis-0508.github.io/pizza-order-tool/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-f7df1e?logo=javascript&logoColor=black)](script.js)
+[![License](https://img.shields.io/badge/license-MIT-4d6b2f)](LICENSE)
 
-- 📝 Enter your name and select pizza toppings  
-- 🍕 Choose size, quantity, presets, and add notes/allergies  
-- 🧾 Edit/remove orders, sorted summary, grouped duplicates, and copy export  
-- 🌐 Dynamic multi-language user interface with easy language switching  
-- 📋 Summary view showing all submitted orders for easy review  
+<img src="docs/images/summary.webp" alt="Order list and generated summary for three people" width="600">
 
----
+</div>
 
-## ⚙️ Setup
+## Overview
 
-Simply open `index.html` in a modern browser.  
-For full functionality (fetch API), serve it via a local web server (e.g. `Live Server` extension in VSCode).
+Made for small offices, events and casual meetups: each person enters a name and picks toppings, and the app groups identical orders into a list you can copy. Plain HTML, CSS and JavaScript, no build step and no backend.
 
----
+## Features
 
-## 🌍 Languages
+**Ordering.** Size, quantity, preset pizzas, toppings, allergies and notes. Orders can be edited or removed.
 
-Translations are stored as JSON files in the `locales` folder:  
-- `locales/lang_en.json` (English)  
-- `locales/lang_de.json` (German)  
-- `locales/lang_it.json` (Italian)  
-- `locales/lang_el.json` (Greek)
+**Summary.** Sorted by person, with identical orders grouped and a copy button.
 
-Adding more languages is easy by adding new JSON files.
+**Languages.** German, English, Italian and Greek, switchable at any time. Translations are JSON files in `locales/`.
 
----
+## Screenshots
 
-## 🛠️ Use Cases
+<img src="docs/images/form.webp" alt="Order form with size, preset, topping buttons, allergies and notes" width="450">
 
-- Collect pizza orders efficiently in small teams or gatherings  
-- Avoid confusion with multiple toppings and orders  
-- Easy language switching supports international groups  
+## Quick start
 
----
+Try the [live demo](https://luis-0508.github.io/pizza-order-tool/), or serve the folder with any local web server (opening `index.html` directly blocks loading the translations):
 
-## 🛠️ Roadmap
+```bash
+python -m http.server 8000
+```
 
-- ➕ Add more language support  
-- 💾 Save orders in browser local storage  
-- 📱 Responsive UI improvements for mobile devices  
-- 🔌 Backend integration for real order processing  
+## Project status
 
----
+The app works for collecting and summarising orders. Orders live only in the open tab and are lost on reload.
 
-## 📄 License
+Ideas for later: more languages, saving orders in local storage, better mobile layout, a backend.
 
-This project is licensed under the [MIT License](LICENSE).
+## Contributing
 
----
+Issues and pull requests are welcome.
 
-## 🔗 Live Demo
+## License
 
-Try out the app here:  
-[https://Luis-0508.github.io/pizza-order-tool/](https://Luis-0508.github.io/pizza-order-tool/)
+[MIT](LICENSE)
